@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#0c0b21">
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="Fly from a hidden lake to the flowers of Slyke Planet in this 20-second animated short.">
+  <meta name="author" content="om0906-lab">
   <title>A Dripleen Takes Flight · Slyke Planet</title>
   <style>
     * { box-sizing: border-box; }
@@ -89,6 +90,9 @@
     }
     a:hover { color: white; text-decoration-color: currentColor; }
     :focus-visible { outline: .2rem solid #ffde94; outline-offset: .3rem; }
+    @media (max-width: 36rem) {
+      footer .details { display: none; }
+    }
     @media (max-height: 32rem) and (orientation: landscape) {
       body { padding-block: .5rem; }
       main { width: min(92vw, calc((100svh - 6rem) * 16 / 9)); }
@@ -138,7 +142,8 @@
       It flies past glowing crystals to water yellow flowers as night falls.
       Instrumental music and water sounds accompany the flight.</p>
     <footer>
-      <span>20 seconds · No dialogue</span>
+      <span>Created by <a href="https://github.com/om0906-lab" rel="author">@om0906-lab</a></span>
+      <span class="details">20 seconds · No dialogue</span>
       <a href="films/Dripleen.mp4" aria-label="Open A Dripleen Takes Flight as an MP4">
         Open MP4
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"

@@ -2,7 +2,7 @@
 
 **Creator and primary author** · [@om0906-lab](https://github.com/om0906-lab)
 
-**[Watch A Dripleen Takes Flight](https://a7irbanm.github.io/slyke-planet/)** · [Open MP4](films/Dripleen.mp4) · 20 seconds · 1280 × 720 · 30 fps · stereo
+**[Watch A Dripleen Takes Flight](https://om0906-lab.github.io/slyke-planet/)** · [Open MP4](films/Dripleen.mp4) · 20 seconds · 1280 × 720 · 30 fps · stereo
 
 In one continuous shot, a Dripleen fills up at an underground lake, flies through
 a crack lined with crystals and waters the yellow plants just before nightfall.

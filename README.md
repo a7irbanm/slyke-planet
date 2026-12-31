@@ -1,4 +1,4 @@
-# Slyke Planet
+# Slyke Planet - Civilization 1
 
 **Creator and primary author** · [@om0906-lab](https://github.com/om0906-lab)
 
